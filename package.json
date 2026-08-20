@@ -1,0 +1,25 @@
+{
+  "name": "cross-platform-task-asset-tracker",
+  "version": "1.0.0",
+  "description": "Unified React & React Native style Task and Asset Tracking platform with Express REST API, RBAC, PostgreSQL indexing, Docker containerization, and CI/CD automation.",
+  "private": true,
+  "scripts": {
+    "start": "node server/src/index.js",
+    "server": "node server/src/index.js",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "npm run build --prefix client",
+    "test": "node scripts/test-api.js"
+  },
+  "keywords": [
+    "react",
+    "express",
+    "postgresql",
+    "docker",
+    "github-actions",
+    "rbac",
+    "jwt"
+  ],
+  "author": "",
+  "license": "ISC"
+}
